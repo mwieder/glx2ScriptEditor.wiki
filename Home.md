@@ -16,7 +16,7 @@ NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder 
 * Clairvoyance (default after 4 typed characters)
 * Clairvoyance knows the difference between commands and functions: it won't suggest values that are inappropriate for the context
 
-![Clairvoyance1.png](https://bitbucket.org/repo/GXy6K/images/3435897224-Clairvoyance1.png)
+![Clairvoyance1.png](../blob/master/documentation/images/Clairvoyance1.png)
 ![Clairvoyance2.png](https://bitbucket.org/repo/GXy6K/images/38544633-Clairvoyance2.png)
 
 * Hyperlinking handlers
