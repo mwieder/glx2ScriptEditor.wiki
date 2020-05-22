@@ -133,7 +133,3 @@ bracket selected code with:
 ![unquote.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/unquote.png)
 * Breakpoints show up in red to catch your attention.
 ![redbreakpoint.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/redbreakpoint.png)
-
--- 
--Mark Wieder
- mwieder@ahsoftware.net
