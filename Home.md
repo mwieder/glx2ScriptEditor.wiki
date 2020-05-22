@@ -89,7 +89,7 @@ This is a big deal. I got rid of the old undo mechanism that wasn't really worki
      
 ## Refactoring from the Script menu
 
-* Refactoring support has been moved to the Refactor plugin.
+* Refactoring support has been moved to the Refactor plugin. (https://github.com/mwieder/revRefactor)
    
 ## Script formatting from the Script menu
 
