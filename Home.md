@@ -1,8 +1,6 @@
-# README #
+GLX2 Script Editor for LiveCode
 
 ### Release Notes for the GLX2 Script Editor
-
-download site: `https://bitbucket.org/mwieder/glx2/downloads`
 
 * Licensing changed to MIT model
 
