@@ -12,7 +12,7 @@ NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder 
 
 ## Features
 * Clairvoyance typeahead (default after 4 typed characters)
-* Clairvoyance knows the difference between commands and functions: it won't suggest values that are inappropriate for the context
+* Clairvoyance knows the difference between commands and functions: it won't suggest values that are inappropriate for the syntax: it won't suggest commands where only functions can be used, etc.
 * The Clairvoyance trigger can be changed from 4 characters in the Preferences panel.
 
 ![Clairvoyance1.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Clairvoyance1.png)
