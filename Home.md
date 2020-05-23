@@ -11,8 +11,9 @@ For best results, it's a good idea to delete any "GLX2 Code Prefs.txt" preferenc
 NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder as glx2 itself. If you have an older "glx2 Plugins.txt" file you can get rid of it. I renamed the new file to eliminate the embedded space, and the older naming convention will just be ignored. Current external plugin integrations are lcTaskList and PowerDebug.
 
 ## Features
-* Clairvoyance (default after 4 typed characters)
+* Clairvoyance typeahead (default after 4 typed characters)
 * Clairvoyance knows the difference between commands and functions: it won't suggest values that are inappropriate for the context
+* The Clairvoyance trigger can be changed from 4 characters in the Preferences panel.
 
 ![Clairvoyance1.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Clairvoyance1.png)
 ![Clairvoyance2.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Clairvoyance2.png)
@@ -111,7 +112,7 @@ bracket selected code with:
 * Documentation generation. Inline javadoc-style - select from the contextual menu.
 
 ## Compatibility
-* GLX2 is now using features from recent LiveCode builds, so it is compatible with LiveCode 9. Possibley 8.
+* GLX2 is now using features from recent LiveCode builds, so it is compatible with LiveCode 9. Possibly 8.
 * Compatibility with Bill Vlahos' lcTaskList plugin. If you have this installed, right-click on a line in the script editor to insert a task comment.
 * Better PowerDebug integration on script errors:
    error text appears in GLX2 statusbar and as tooltip on line with error
