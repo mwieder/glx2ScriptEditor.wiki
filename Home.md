@@ -117,9 +117,9 @@ bracket selected code with:
 * Better PowerDebug integration on script errors:
    error text appears in GLX2 statusbar and as tooltip on line with error
 
-* You can highlight the outline of control structures by selecting (for instance) an if statement and pressing control-shift-O (for outline) to show where its corresponding end if statement is. Or select the end statement to see the beginning of the control structure. This works with if, repeat, switch, and try structures. You can scroll the screen to view long control structures, and finally press control-shift-O again to when you're done.
+* You can highlight the outline of control structures by selecting (for instance) an if statement and pressing control-shift-O (for outline... that's an Oh, not a zero) to show where its corresponding end if statement is. Or select the end statement to see the beginning of the control structure. This works with if, repeat, switch, and try structures. You can scroll the screen to view long control structures, and finally press control-shift-O again to when you're done.
 ![highlighting.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/highlighting.png)
-* You can do the same with a right or left parenthesis (select or click just inside the parenthesis) to highlight text to its matching parenthesis. This also works for array keys and JSON objects: clicking to the inside of any "(){}[]" string will highlight its matching delimiter.
+* You can do the same with a right or left parenthesis (select or click just inside the parenthesis and press control-shift-O) to highlight text to its matching parenthesis. This also works for array keys and JSON objects: invoking the outline inside of any "(){}[]" string will highlight its matching delimiter.
 
 ## Plugin support
 * Plugin support through contextual menus.
