@@ -24,12 +24,12 @@ NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder 
 
  handler links are in italics if in some other script, plain text if in the same script
 
- click a handler link to go to the handler declaration and create a breadcrumb to allow you to return to the original location.
+ Click a handler link to go to the handler declaration and create a breadcrumb to allow you to return to the original location.
 ## * Breadcrumbs
 
- click to return to that script point
+ click to return to the original script point
 
- option-click to remove the breadcrumb
+ shift-click to remove the breadcrumb
 
 ## * Unlimited undos!
 
