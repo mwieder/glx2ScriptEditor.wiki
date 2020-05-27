@@ -87,13 +87,16 @@ This is a big deal. I got rid of the old undo mechanism that wasn't really worki
 ![Preferences.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Preferences.png)
 
 * Ruled lines in scripts
+
 ![RuledLines.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/RuledLines.png)
 
 * Code folding preference for control structures
+
 ![CodeFolding.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/CodeFolding.png)
 
 * Colorization
 * Italicize comments
+
 ![ItalicizedComment.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/ItalicizedComment.png)
 
 ![ItalicizedBlockComment.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/ItalicizedBlockComment.png)
