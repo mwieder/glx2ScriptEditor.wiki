@@ -6,11 +6,15 @@
 
 ## Installing:
 
-The GLX2 Script Editor should be placed in your user Plugins folder. The next time you launch the LiveCode IDE you will see the GLX2 status bar under the LiveCode menubar. At the right of the GLX2 status bar is the script editor toggle button. If you are currently using the IDE's script editor the status bar will have a background color that matches your edition of LiveCode (Community, CommunityPlus, Indy, Business) and the toggle button at the right will say "GLX2" and have a contrasting background color. Clicking on the toggle button will switch your editor preference between the IDE's script editor and the GLX2 script editor.
+The GLX2 Script Editor should be placed in your user Plugins folder. The next time you launch the LiveCode IDE you will see the GLX2 status bar under the LiveCode menubar.
+
+At the right of the GLX2 status bar is the script editor toggle button. If you are currently using the IDE's script editor the status bar will have a background color that matches your edition of LiveCode (Community, CommunityPlus, Indy, Business) and the toggle button at the right will say "GLX2" and have a contrasting background color. Clicking on the toggle button will switch your editor preference between the IDE's script editor and the GLX2 script editor.
 
 ![StatusToggle1.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/StatusToggle1.png)
 
 ![StatusToggle2.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/StatusToggle2.png)
+
+ The first time you launch the GLX2 script editor you will see the preferences panel with the default preferences. You can invoke the preferences panel at any time by either selecting glx2ScriptEditor from the Plugins menu of the LiveCode menubar or by right-clicking the script editor toggle button in the status bar.
 
 The text of the status bar will show you the current build unless you're moving the mouse over a LiveCode stack, in which case the text will show you the object you're hovering over.
 
