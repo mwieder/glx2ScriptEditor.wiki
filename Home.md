@@ -6,7 +6,9 @@
 
 ## Installing:
 
-For best results, it's a good idea to delete any "GLX2 Code Prefs.txt" preferences file in your Plugins directory. Some custom properties have been deprecated, and they may resurrect themselves if they're in a previously-existing preferences file and cause undefined behavior.
+The GLX2 Script Editor should be placed in your user Plugins folder. The next time you launch the LiveCode IDE you will see the GLX2 status bar under the LiveCode menubar. At the right of the GLX2 status bar is the script editor toggle button. If you are currently using the IDE's script editor the status bar will have a background color that matches your edition of LiveCode (Community, CommunityPlus, Indy, Business) and the toggle button at the right will say "GLX2" and have a contrasting background color. Clicking on the toggle button will switch your editor preference between the IDE's script editor and the GLX2 script editor. If you're using OSX then the Mac menubar will change to the GLX2 script editor's menubar when you're editing scripts.
+
+For best results, it's a good idea to delete any "GLX2 Code Prefs.txt" preferences file in your Plugins directory. Some custom properties have been deprecated, and they may resurrect themselves if they're in a previously-existing preferences file and cause undefined behavior. If there is no preferences file in the Plugins folder then a new one will be created.
 
 NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder as glx2 itself. If you have an older "glx2 Plugins.txt" file you can get rid of it. I renamed the new file to eliminate the embedded space, and the older naming convention will just be ignored. Current external plugin integrations are lcTaskList and PowerDebug.
 
@@ -18,6 +20,13 @@ NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder 
 ![Clairvoyance1.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Clairvoyance1.png)
 ![Clairvoyance2.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Clairvoyance2.png)
 
+## * Handler folders
+
+![HandlerLinks.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/HandlerGroups.png)
+
+When editing scripts you can enter a line starting with "-->" to create a handler group.
+This will create a folder in the handlers pane to help you organize your handlers. If there are no handler groups then a virtual group folder named "All handlers" will appear. Double click a handler group folder to see the handlers in the group.
+
 ## * Hyperlinking handlers
 
 ![HandlerLinks.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/HandlerLinks.png)
@@ -25,6 +34,7 @@ NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder 
  handler links are in italics if in some other script, plain text if in the same script
 
  Click a handler link to go to the handler declaration and create a breadcrumb to allow you to return to the original location.
+
 ## * Breadcrumbs
 
  click a breadcrumb to return to the original script point
