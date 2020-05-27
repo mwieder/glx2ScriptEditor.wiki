@@ -6,7 +6,14 @@
 
 ## Installing:
 
-The GLX2 Script Editor should be placed in your user Plugins folder. The next time you launch the LiveCode IDE you will see the GLX2 status bar under the LiveCode menubar. At the right of the GLX2 status bar is the script editor toggle button. If you are currently using the IDE's script editor the status bar will have a background color that matches your edition of LiveCode (Community, CommunityPlus, Indy, Business) and the toggle button at the right will say "GLX2" and have a contrasting background color. Clicking on the toggle button will switch your editor preference between the IDE's script editor and the GLX2 script editor. If you're using OSX then the Mac menubar will change to the GLX2 script editor's menubar when you're editing scripts.
+The GLX2 Script Editor should be placed in your user Plugins folder. The next time you launch the LiveCode IDE you will see the GLX2 status bar under the LiveCode menubar. At the right of the GLX2 status bar is the script editor toggle button. If you are currently using the IDE's script editor the status bar will have a background color that matches your edition of LiveCode (Community, CommunityPlus, Indy, Business) and the toggle button at the right will say "GLX2" and have a contrasting background color. Clicking on the toggle button will switch your editor preference between the IDE's script editor and the GLX2 script editor.
+
+![StatusToggle1.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/StatusToggle1.png)
+![StatusToggle2.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/StatusToggle2.png)
+
+The text of the status bar will show you the current build unless you're moving the mouse over a LiveCode stack, in which case the text will show you the object you're hovering over.
+
+If you're using OSX then the Mac menubar will change to the GLX2 script editor's menubar when you're editing scripts.
 
 For best results, it's a good idea to delete any "GLX2 Code Prefs.txt" preferences file in your Plugins directory. Some custom properties have been deprecated, and they may resurrect themselves if they're in a previously-existing preferences file and cause undefined behavior. If there is no preferences file in the Plugins folder then a new one will be created.
 
