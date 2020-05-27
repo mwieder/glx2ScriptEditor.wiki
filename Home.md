@@ -30,7 +30,7 @@ NOTE: the glx2Plugins.txt file should be placed in the same user plugins folder 
 
 ## * Handler folders
 
-![HandlerLinks.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/HandlerGroups.png)
+![HandlerGroups.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/HandlerGroups.png)
 
 When editing scripts you can enter a line starting with "-->" to create a handler group.
 This will create a folder in the handlers pane to help you organize your handlers. If there are no handler groups then a virtual group folder named "All handlers" will appear. Double click a handler group folder to see the handlers in the group.
@@ -45,9 +45,11 @@ This will create a folder in the handlers pane to help you organize your handler
 
 ## * Breadcrumbs
 
- click a breadcrumb to return to the original script point
+![Breadcrumbs.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/Breadcrumbs.png)
 
- shift-click to remove the breadcrumb
+ click a breadcrumb to return to the original script point it represents
+
+ shift-click to remove the breadcrumb from the list
 
 ## * Unlimited undos!
 
@@ -88,17 +90,22 @@ This is a big deal. I got rid of the old undo mechanism that wasn't really worki
 
 * Colorization
 * Italicize comments
+![ItalicizedComment.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/ItalicizedComment.png)
+
+![ItalicizedBlockComment.png](https://github.com/mwieder/glx2ScriptEditor/blob/master/documentation/images/ItalicizedBlockComment.png)
+
 * Bold Folder Names
 * Capitalize Control Structures
-* Show/Sort Handler List
+* Sort Handler List
 * Chalkboard or Alabaster theme
-* Font: typeface, size
+* Font choices: typeface, size
 * Indentation depth
-* Complete on return preference
-* Autosave, Autoarchive options
+* Complete structures on return preference
+* Autosave and Autoarchive options
 * Test-Driven Development encouragement
 * Explicit Variables option
 * Restore Last Session on Startup
+* Handler links/Bold Handler links
 
 * Code stubbing added to new commands and functions with optional support to aid in Test-Driven Development.
 
