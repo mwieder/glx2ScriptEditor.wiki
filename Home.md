@@ -51,9 +51,9 @@ This is a big deal. I got rid of the old undo mechanism that wasn't really worki
 * control-tab and shift-control tab move among the open script editor tabs.
 * Return key on OSX now compiles script, Enter enters a newline. Return on a compiled script closes that tab.
 * Support for code script drag-and-drop and option-drag cloning
-* Bracketing in place if text is selected, insertion of character otherwise
+* Bracketing in place if text is selected, insertion of the single character otherwise
 
-  supported characters" single quote, double quote, (, [, {
+  supported characters are single quote, double quote, (, [, {
 
 * Hover tooltip features:
    constants show their values
@@ -65,7 +65,7 @@ This is a big deal. I got rid of the old undo mechanism that wasn't really worki
 * F7 toggles between browse and edit tools
 * The F3 key acts like command-G as a "Find Again" command
 * Alt-F7 key is also Find Again.
-* Control-shift-O outlines the selected control structure
+* Control-shift-O (that's the letter O, not a zero) Outlines the selected control structure
 * Option-return inserts a single divider
 * Option-shift-return inserts a double divider
 
